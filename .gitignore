@@ -1,0 +1,18 @@
+@"
+# Virtual environments
+.venv/
+venv/
+env/
+.env
+
+# dbt artifacts & credentials
+target/
+dbt_packages/
+logs/
+.user.yml
+profiles.yml
+
+# Python cache
+__pycache__/
+*.py[cod]
+"@ | Set-Content -Path .gitignore -Encoding UTF8

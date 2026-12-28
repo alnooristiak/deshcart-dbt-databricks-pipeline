@@ -1,0 +1,61 @@
+product_id,product_name,category,price
+prod_001,Miniket Rice Premium 5kg,Rice & Grains,360.0
+prod_002,Nazirshail Rice 5kg,Rice & Grains,390.0
+prod_003,Chinigura Aromatic Rice 1kg,Rice & Grains,145.0
+prod_004,Basmati Rice 1kg,Rice & Grains,320.0
+prod_005,Atash Rice 5kg,Rice & Grains,295.0
+prod_006,Red Rice (Lal Chal) 1kg,Rice & Grains,110.0
+prod_007,Moshur Dal (Local) 1kg,Lentils & Pulses,135.0
+prod_008,Moshur Dal (Imported) 1kg,Lentils & Pulses,115.0
+prod_009,Mug Dal Premium 1kg,Lentils & Pulses,170.0
+prod_010,Boot Dal (Chana) 1kg,Lentils & Pulses,120.0
+prod_011,Kheshari Dal 1kg,Lentils & Pulses,105.0
+prod_012,Mashkalai Dal 500g,Lentils & Pulses,110.0
+prod_013,Rupchanda Soybean Oil 5L,Cooking Oil,850.0
+prod_014,Teer Soybean Oil 2L,Cooking Oil,344.0
+prod_015,Radhuni Mustard Oil 500ml,Cooking Oil,165.0
+prod_016,Fresh Sunflower Oil 2L,Cooking Oil,520.0
+prod_017,Aarong Dairy Pure Ghee 200g,Cooking Oil,340.0
+prod_018,Pran Mustard Oil 1L,Cooking Oil,295.0
+prod_019,Teer Atta (Wheat Flour) 2kg,Cooking Essentials,120.0
+prod_020,Fresh Maida 1kg,Cooking Essentials,72.0
+prod_021,Fresh Refined Sugar 1kg,Cooking Essentials,135.0
+prod_022,ACI Pure Salt 1kg,Cooking Essentials,42.0
+prod_023,Teer Suji 500g,Cooking Essentials,55.0
+prod_024,Red Sugar (Lal Chini) 1kg,Cooking Essentials,160.0
+prod_025,Radhuni Turmeric Powder 200g,Spices,115.0
+prod_026,Radhuni Chili Powder 200g,Spices,125.0
+prod_027,Pran Coriander Powder 200g,Spices,85.0
+prod_028,Cumin Powder (Jira) 100g,Spices,145.0
+prod_029,Radhuni Beef Masala 100g,Spices,110.0
+prod_030,Radhuni Biryani Masala 40g,Spices,65.0
+prod_031,Onion (Local) 1kg,Fresh Produce,110.0
+prod_032,Garlic (Local) 500g,Fresh Produce,115.0
+prod_033,Ginger 500g,Fresh Produce,120.0
+prod_034,Potato (Diamond) 1kg,Fresh Produce,55.0
+prod_035,Farm Chicken Eggs (Brown) 12pcs,Dairy & Eggs,155.0
+prod_036,Aarong Pasteurized Milk 1L,Dairy & Eggs,95.0
+prod_037,Dano Full Cream Milk Powder 500g,Dairy & Eggs,445.0
+prod_038,Marks Milk Powder 500g,Dairy & Eggs,425.0
+prod_039,Aarong Salted Butter 200g,Dairy & Eggs,290.0
+prod_040,Pran UHT Milk 1L,Dairy & Eggs,105.0
+prod_041,Ispahani Mirzapore Tea 400g,Beverages,230.0
+prod_042,Taaza Black Tea 400g,Beverages,215.0
+prod_043,Nescafe Classic Coffee Jar 50g,Beverages,240.0
+prod_044,Tang Orange Drink 500g,Beverages,490.0
+prod_045,Rooh Afza Sharbat 750ml,Beverages,360.0
+prod_046,Maggi 2-Minute Noodles 8-Pack,Snacks & Noodles,160.0
+prod_047,Mr. Noodles Magic Masala 8-Pack,Snacks & Noodles,150.0
+prod_048,Olympic Energy Plus Biscuit 350g,Snacks & Noodles,75.0
+prod_049,Ruchi BBQ Chanachur 350g,Snacks & Noodles,95.0
+prod_050,Pran Frooto Mango Drink 1L,Beverages,110.0
+prod_051,Rin Power White Detergent 1kg,Household,165.0
+prod_052,Surf Excel Matic 1kg,Household,260.0
+prod_053,Vim Dishwash Liquid 500ml,Household,130.0
+prod_054,Harpic Toilet Cleaner 750ml,Household,145.0
+prod_055,Bashundhara Facial Tissue 120pcs,Household,75.0
+prod_056,Dettol Original Soap 125g,Personal Care,68.0
+prod_057,Lux Soft Glow Soap 100g,Personal Care,60.0
+prod_058,Sunsilk Black Shine Shampoo 340ml,Personal Care,395.0
+prod_059,Colgate Strong Teeth Toothpaste 200g,Personal Care,165.0
+prod_060,Parachute Coconut Oil 500ml,Personal Care,285.0
