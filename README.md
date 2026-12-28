@@ -86,55 +86,58 @@ Auto-generated dbt documentation site covering raw seeds, staging/intermediate v
 
 ## 📂 Repository Structure
 
+## 📂 Repository Structure
+
+```text
 deshcart-dbt-databricks-pipeline/
 ├── .github/workflows/
-│ ├── deploy-bundle-dev.yml # CI/CD deployment for dev target
-│ └── deploy-bundle-prod.yml # CI/CD deployment for prod target
+│   ├── deploy-bundle-dev.yml       # CI/CD deployment for dev target
+│   └── deploy-bundle-prod.yml      # CI/CD deployment for prod target
 ├── docs/
-│ ├── analysis_notebook.ipynb # SQL business analysis notebook
-│ └── star_schema.png # Dimensional modeling diagram
+│   ├── analysis_notebook.ipynb     # SQL business analysis notebook
+│   └── star_schema.png             # Dimensional modeling diagram
 ├── img_resorces/
-│ ├── architecture_animated.svg # Animated end-to-end architecture diagram
-│ ├── 01_github_actions_cicd.png
-│ ├── 02_databricks_job_run.png
-│ ├── 03_unity_catalog_medallion.png
-│ ├── 04_gold_sql_analytics.png
-│ ├── 05_databricks_dashboard.png
-│ └── 06_dbt_docs_catalog.png
+│   ├── architecture_animated.svg   # Animated end-to-end architecture diagram
+│   ├── 01_github_actions_cicd.png
+│   ├── 02_databricks_job_run.png
+│   ├── 03_unity_catalog_medallion.png
+│   ├── 04_gold_sql_analytics.png
+│   ├── 05_databricks_dashboard.png
+│   └── 06_dbt_docs_catalog.png
 ├── macros/
-│ └── generate_schema_name.sql # Clean schema naming macro
+│   └── generate_schema_name.sql    # Clean schema naming macro
 ├── models/
-│ ├── staging/
-│ │ ├── \_staging_models.yml
-│ │ ├── stg_order_items.sql
-│ │ ├── stg_orders.sql
-│ │ └── stg_products.sql
-│ ├── intermediate/
-│ │ ├── \_intermediate_models.yml
-│ │ ├── int_order_items_with_product.sql
-│ │ └── int_orders_enriched.sql
-│ └── marts/core/
-│ ├── \_exposures.yml
-│ ├── \_marts_core.yml
-│ ├── dim_products.sql
-│ ├── fct_order_items.sql
-│ └── fct_orders.sql
+│   ├── staging/
+│   │   ├── _staging_models.yml
+│   │   ├── stg_order_items.sql
+│   │   ├── stg_orders.sql
+│   │   └── stg_products.sql
+│   ├── intermediate/
+│   │   ├── _intermediate_models.yml
+│   │   ├── int_order_items_with_product.sql
+│   │   └── int_orders_enriched.sql
+│   └── marts/core/
+│       ├── _exposures.yml
+│       ├── _marts_core.yml
+│       ├── dim_products.sql
+│       ├── fct_order_items.sql
+│       └── fct_orders.sql
 ├── resources/
-│ └── dbt_deshcart_job.yml # Databricks Asset Bundle job definition
+│   └── dbt_deshcart_job.yml        # Databricks Asset Bundle job definition
 ├── seeds/
-│ ├── raw_customers.csv
-│ ├── raw_order_items.csv
-│ ├── raw_orders.csv
-│ └── raw_products.csv
+│   ├── raw_customers.csv
+│   ├── raw_order_items.csv
+│   ├── raw_orders.csv
+│   └── raw_products.csv
 ├── snapshots/
-│ └── scd_customers.sql # SCD Type 2 customer snapshot
+│   └── scd_customers.sql           # SCD Type 2 customer snapshot
 ├── .gitignore
-├── databricks.yml # Databricks Asset Bundle root config
-├── dbt_project.yml # dbt project configuration
+├── databricks.yml                  # Databricks Asset Bundle root config
+├── dbt_project.yml                 # dbt project configuration
 ├── package-lock.yml
-├── packages.yml # dbt_utils package dependency
-├── profiles.yml.example # Example dbt-databricks connection profile
-└── requirements.txt # Python dependencies (dbt-core, dbt-databricks)
+├── packages.yml                    # dbt_utils package dependency
+├── profiles.yml.example            # Example dbt-databricks connection profile
+└── requirements.txt                # Python dependencies (dbt-core, dbt-databricks)
 
 ---
 
@@ -175,7 +178,8 @@ To enable automated deployments in your own fork, configure the following **GitH
 
 ## 👤 Author
 
-**Al Noor Istiak Mahmud**  
+**Al Noor Istiak Mahmud**
 Data Engineering • Cloud • Databricks • dbt
 
 - **GitHub:** [@alnooristiak](https://github.com/alnooristiak)
+```
