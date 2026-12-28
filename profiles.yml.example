@@ -1,4 +1,4 @@
-shopflow_analytics:
+deshcart_analytics:
   target: dev
   outputs:
     dev:

@@ -1,7 +1,7 @@
 resources:
   jobs:
-    shopflow_dbt_job:
-      name: shopflow_dbt_job
+    deshcart_dbt_job:
+      name: deshcart_dbt_job
       tasks:
         - task_key: run_dbt_job
           dbt_task:
