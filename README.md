@@ -86,8 +86,6 @@ Auto-generated dbt documentation site covering raw seeds, staging/intermediate v
 
 ## 📂 Repository Structure
 
-## 📂 Repository Structure
-
 ```text
 deshcart-dbt-databricks-pipeline/
 ├── .github/workflows/
@@ -138,30 +136,42 @@ deshcart-dbt-databricks-pipeline/
 ├── packages.yml                    # dbt_utils package dependency
 ├── profiles.yml.example            # Example dbt-databricks connection profile
 └── requirements.txt                # Python dependencies (dbt-core, dbt-databricks)
+```
 
 ---
 
 ## 🚀 How to Run Locally
 
-1. Clone the repository & set up virtual environment:
-   git clone https://github.com/alnooristiak/deshcart-dbt-databricks-pipeline.git
-   cd deshcart-dbt-databricks-pipeline
-   python -m venv .venv
-   .venv\Scripts\Activate.ps1 # Windows PowerShell (macOS/Linux: source .venv/bin/activate)
-   pip install -r requirements.txt
+1. **Clone the repository & set up virtual environment:**
 
-2. Configure Databricks Connection:
+```bash
+git clone [https://github.com/alnooristiak/deshcart-dbt-databricks-pipeline.git](https://github.com/alnooristiak/deshcart-dbt-databricks-pipeline.git)
+cd deshcart-dbt-databricks-pipeline
+
+python -m venv .venv
+# Windows PowerShell:
+.venv\Scripts\Activate.ps1
+# macOS/Linux:
+# source .venv/bin/activate
+
+pip install -r requirements.txt
+```
+
+2. **Configure Databricks Connection:**
    Copy `profiles.yml.example` to `profiles.yml` (never commit `profiles.yml` with real tokens) and fill in your Databricks SQL Warehouse host, HTTP path, catalog (`workspace`), and personal access token.
 
-3. Run the Pipeline:
-   dbt debug # Verify Databricks connectivity
-   dbt deps # Install dbt_utils package
-   dbt seed # Load synthetic BD grocery CSVs into bronze
-   dbt snapshot # Build/update scd_customers (SCD Type 2)
-   dbt run # Build silver views & gold incremental tables
-   dbt test # Execute schema data quality tests
-   dbt docs generate # Generate lineage & catalog artifacts
-   dbt docs serve # Preview interactive documentation locally
+3. **Run the Pipeline:**
+
+```bash
+dbt debug           # Verify Databricks connectivity
+dbt deps            # Install dbt_utils package
+dbt seed            # Load synthetic BD grocery CSVs into bronze
+dbt snapshot        # Build/update scd_customers (SCD Type 2)
+dbt run             # Build silver views & gold incremental tables
+dbt test            # Execute schema data quality tests
+dbt docs generate   # Generate lineage & catalog artifacts
+dbt docs serve      # Preview interactive documentation locally
+```
 
 ---
 
@@ -178,8 +188,7 @@ To enable automated deployments in your own fork, configure the following **GitH
 
 ## 👤 Author
 
-**Al Noor Istiak Mahmud**
+**Al Noor Istiak Mahmud**  
 Data Engineering • Cloud • Databricks • dbt
 
 - **GitHub:** [@alnooristiak](https://github.com/alnooristiak)
-```
